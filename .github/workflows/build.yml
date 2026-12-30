@@ -1,0 +1,9 @@
+cd TchnoCam
+git init -b main
+git add .
+git update-index --chmod=+x gradlew
+git commit -m "TCHNO Cam 1.0"
+gh auth login
+gh repo create TchnoCam --private --source=. --push
+gh run watch
+gh run download -n TchnoCam-debug-apk
